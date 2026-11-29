@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Fil d'Histoire",
+    "slug": "fil-histoire",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.filhistoire.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "UIBackgroundModes": ["location", "audio"]
+      }
+    },
+    "android": {
+      "package": "com.filhistoire.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Fil d'Histoire utilise ta position pendant la sortie pour te raconter les lieux historiques au moment où tu passes devant, même téléphone verrouillé.",
+          "locationWhenInUsePermission": "Fil d'Histoire utilise ta position pour te raconter les lieux historiques au passage.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ]
+    ]
+  }
+}
