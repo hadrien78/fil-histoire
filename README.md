@@ -1,5 +1,12 @@
 # Fil d'Histoire — V1.1
 
+## ▶️ [Lancer dans Snack](https://snack.expo.dev/?name=Fil%20d%27Histoire&platform=mydevice&dependencies=expo-location%2Cexpo-task-manager%2Cexpo-speech%2Cexpo-document-picker%2C%40react-native-async-storage%2Fasync-storage%2Creact-native-safe-area-context%2Cexpo-status-bar&files=%7B%22App.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2FApp.js%22%7D%2C%22src%2Fgeo.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2Fsrc%2Fgeo.js%22%7D%2C%22src%2Fgpx.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2Fsrc%2Fgpx.js%22%7D%2C%22src%2Fguide.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2Fsrc%2Fguide.js%22%7D%2C%22src%2Fstorage.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2Fsrc%2Fstorage.js%22%7D%2C%22src%2Fwikipedia.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhadrien78%2Ffil-histoire%2Fmain%2Fsrc%2Fwikipedia.js%22%7D%7D)
+
+Ce lien charge les fichiers depuis ce dépôt GitHub et installe les modules tout seul.
+Ensuite : onglet **My Device** → scanner le QR code avec l'iPhone (Expo Go).
+Chaque nouvelle version poussée ici est prise en compte à la prochaine ouverture du lien.
+
+
 Audioguide pour la course et la rando : tu prépares une trace, l'app trouve les lieux historiques
 sur Wikipédia, puis pendant la sortie elle te les raconte dans les écouteurs au moment où
 tu passes devant. Strava (ou ta montre) enregistre en parallèle, comme d'habitude.
